@@ -141,7 +141,7 @@ const pageHeading = computed(() => {
     return window.login_page_heading
   }
 
-  return 'Simple Invoicing for Individuals Small Businesses'
+  return 'Smart Invoicing for Growing Businesses'
 })
 
 const pageDescription = computed(() => {
@@ -149,14 +149,14 @@ const pageDescription = computed(() => {
     return window.login_page_description
   }
 
-  return 'InvoiceShelf helps you track expenses, record payments & generate beautiful invoices & estimates.'
+  return 'Incogia Invoice helps you send professional invoices & estimates, record payments and track expenses, all in one place.'
 })
 
 const copyrightText = computed(() => {
   if (window.copyright_text) {
     return window.copyright_text
   }
-  return 'Copyright @ Incogia group LLC.'
+  return 'Copyright © Incogia Group LLC.'
 })
 
 const loginPageLogo = computed(() => {
