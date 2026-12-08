@@ -18,10 +18,19 @@
   >
     Powered by
     <a
-      href="http://bytefury.com/"
+      href="https://github.com/incogiabuild"
       target="_blank"
+      rel="noopener"
       class="pl-1 font-normal text-gray-900"
-      >Bytefury
-    </a>
+      >Incogia Build</a
+    >
+    <span class="px-2 text-gray-400">·</span>
+    <a
+      href="https://github.com/incogiabuild/invoice"
+      target="_blank"
+      rel="noopener"
+      class="font-normal text-gray-900"
+      >Source code</a
+    >
   </footer>
 </template>
